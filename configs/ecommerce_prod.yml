@@ -1,0 +1,17 @@
+orders:
+  initial_input: raw/orders_initial.csv
+  updates_input: raw/orders_updates.csv
+  output_path: processed/silver/orders
+inventory:
+  initial_input: raw/inventory_initial.csv
+  movements_input: raw/inventory_movements.csv
+  output_path: processed/silver/inventory
+  movements_output: processed/silver/movements
+  categories: [APPAREL, BOOKS, ELECTRONICS, HOME, SPORTS]
+bronze: processed/bronze
+quarantine:
+  output_path: processed/quarantine
+analytics:
+  output_path: processed/gold
+  low_stock_threshold: 20
+  top_n: 10
